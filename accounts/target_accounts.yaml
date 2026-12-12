@@ -1,0 +1,16 @@
+accounts:
+  - name: "ANZ Bank"
+    tier: "Core Major"
+    cloud_stack: ["AWS", "Google Cloud"]
+    pain_points:
+      - "APRA CPS 234 compliance and critical CVE remediation backlog"
+      - "Legacy core banking and mainframe decoupling"
+      - "Multi-cloud Bedrock/Vertex commit burn-down"
+    ecosystem_partners: ["AWS", "Google Cloud", "Snyk", "Atlassian"]
+  - name: "REA Group"
+    tier: "Ramp Accelerator"
+    cloud_stack: ["AWS"]
+    pain_points:
+      - "AI-generated PR sprawl breaking paved-road architecture"
+      - "Supply-chain CVE patching velocity across microservices"
+    ecosystem_partners: ["AWS", "Atlassian", "Snyk"]
